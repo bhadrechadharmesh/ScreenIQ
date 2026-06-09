@@ -2,6 +2,20 @@
 
 An end-to-end NLP and machine learning pipeline that parses resumes against a job description, scores their textual relevance, and predicts their shortlisting probability using a Logistic Regression classifier trained on HR decision data.
 
+
+## Dashboard Preview
+
+### 1. Requirements Setup & Resume Upload
+![Setup Requirements & Resumes](assets/dashboard_setup.png)
+
+### 2. Screened & Ranked Candidates
+![Screened & Ranked Candidates](assets/screened_results.png)
+
+### 3. Detailed Match Alignment Drawer
+![Candidate Details Drawer](assets/candidate_detail.png)
+
+---
+
 ## Features
 
 - **Multi-format Resume Parsing:** Extracts and cleans text from PDF, DOCX, and TXT files.
